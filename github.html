@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub User Finder</title>
+    <link rel="stylesheet" href="./github.css" />
+    <link rel="icon" type="image/png" href="Github.png" />
+  </head>
+  <body>
+    <div class="main">
+      <h1>GitHub User Finder</h1>
+      Username:
+      <input
+        type="text"
+        name="username"
+        id="username"
+        placeholder="Enter GitHub username....."
+      />
+      <button onclick="Search()">Search</button>
+
+      <div id="loading"></div>
+      <div id="error"></div>
+      <div id="profile"></div>
+      <div id="repos"></div>
+    </div>
+
+    <script src="./github.js"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: white;
+}
+
+.main{
+    text-align: center;
+    padding: 30px;
+}
+
+input {
+  padding: 8px;
+  width: 250px;
+  border-radius: 5px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #1f6feb;
+  color: white;
+}
+.profile {
+  margin-top: 20px;
+}
+
+.repos {
+  margin-top: 20px;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+
